@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OULIARIA — Oud · Parfum · Bakhoor",
+  title: "ODYSSI — Oud · Parfum · Bakhoor",
   description:
     "A cinematic fragrance experience exploring essence, origin and ritual.",
 };

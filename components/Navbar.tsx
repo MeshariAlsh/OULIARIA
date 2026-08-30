@@ -37,9 +37,9 @@ export default function Navbar({ locale, onLocaleChange }: NavbarProps) {
 
   return (
     <header className={`nav ${scrolled ? "nav--scrolled" : ""}`}>
-      <a className="wordmark" href="#essence" aria-label="OULIARIA home">
-        <span className="wordmark__latin">OULIARIA</span>
-        <span className="wordmark__arabic" lang="ar">أولياريا</span>
+      <a className="wordmark" href="#essence" aria-label="ODYSSI home">
+        <span className="wordmark__latin">ODYSSI</span>
+        <span className="wordmark__arabic" lang="ar">أوديسي</span>
       </a>
 
       <div className="nav__right">

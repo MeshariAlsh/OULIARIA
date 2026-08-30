@@ -117,8 +117,8 @@ export default function ContactFooter({ locale }: ContactFooterProps) {
 
       <div className="contact__footerline">
         <a href="#essence" className="footer-wordmark">
-          <span>OULIARIA</span>
-          <small lang="ar">أولياريا</small>
+          <span>ODYSSI</span>
+          <small lang="ar">أوديسي</small>
         </a>
         <div>
           <a href="#origin">{t.oud}</a>
